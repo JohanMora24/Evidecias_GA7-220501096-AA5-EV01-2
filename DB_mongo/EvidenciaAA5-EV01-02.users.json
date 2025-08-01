@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "688bddcf7b650a4c2c92e38e"
+  },
+  "email": "camilo_redondo@gmail.com",
+  "password": "$2b$10$4AWMXLFs.tErILEtdZvDX.IGJNpmaFDGaBpcV/Sp5NSW1iMtF1Ac6",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688be7940a84edef4560f14c"
+  },
+  "email": "johan.mora@gmail.com",
+  "password": "$2b$10$IsTt/DmYYi9lleuztFDsTecKabIpmQbS.i8w7eZfyCFLXn8ylbkC6",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688be8010a84edef4560f14f"
+  },
+  "email": "elena_r.e@gmail.com",
+  "password": "$2b$10$2fzqBPEifijMMj9Az8jsvetYLOAKYRWwFEnWHMVp6iH3UiV7CLdfa",
+  "__v": 0
+}]
